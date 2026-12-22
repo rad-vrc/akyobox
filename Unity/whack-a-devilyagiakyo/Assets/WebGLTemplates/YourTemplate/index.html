@@ -301,7 +301,6 @@
             let inputLocked = true;
             const HIGHSCORE_ENDPOINT = '/api/highscores';
             let lastPostedScore = 0;
-            let lastPostedName = 'Anonymous';
             // ローカル保存された自己ベストを読み込む
             let myBestScore = 0;
             try {
@@ -487,7 +486,6 @@
                 const name = getPlayerName();
                 const anonId = getAnonId();
                 lastPostedScore = score;
-                lastPostedName = name;
 
                 // 自己ベスト更新なら保存
                 if (score > myBestScore) {
