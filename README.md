@@ -177,7 +177,7 @@ Unity の変更では、実体側でコンパイルと必要なテストを確�
 ## デプロイ
 
 - ホスティング先: Vercel
-- 作業開始時に現在のブランチと既存差分を確認する。`main` への push は `.github/workflows/vercel-deploy.yml` により本番デプロイにつながる
+- 作業開始時に現在のブランチと既存差分を確認する。`main` への push は Vercel の GitHub 連携により本番デプロイにつながる
 - 公開操作は依頼範囲を確認して行う。ローカルでの確認だけを依頼された場合は、公開まで進めない
 - Brotli配信設定: `vercel.json`（Unity Build の `.br` 配信ヘッダー/rewrites）
 
